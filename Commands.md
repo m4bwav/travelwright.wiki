@@ -14,6 +14,8 @@ python skills/travelwright/scripts/tw.py extract skills/travelwright/evals/fixtu
 
 `skipped` counts emails that held no booking (a promotion, for example). Every item starts as unverified; the agent sets `verified: true` only for fields it checked against the email. Fields: [trip-schema.md](https://github.com/m4bwav/travelwright/blob/main/skills/travelwright/references/trip-schema.md).
 
+Since 0.4.0 it also reads layouts seen in real mail: airline legs stacked one value per line (code, city, time, then the flight number), hotel mails that advertise a rental car (still read as a stay), stay dates written as a range, addresses split over several lines, and 11-digit phone numbers. Example input: `skills/travelwright/evals/fixtures/emails-stacked.json`.
+
 ## events
 
 Lists birthdays (from the people pages) and US holidays that fall inside the trip.
