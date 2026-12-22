@@ -5,6 +5,8 @@ Local facts in the checklist carry a link and the date they were checked. Lines 
 ## Pages
 
 - [Getting started](Getting-Started): install, the first trip, what the agent asks you.
-- [Commands](Commands): `tw.py extract`, `events` and `render`, with real output.
+- [Commands](Commands): `tw.py extract`, `events`, `render` and `stops`, with real output.
+- [Overnight stops](Overnight-Stops): where to sleep on a long drive.
+- [Travel rules](Travel-Rules): the rules the checklist uses, each with its source and the date it was read.
 - [Privacy](Privacy): where your family's details live and what the leak test checks.
 - [FAQ](FAQ): questions about connectors, abroad trips and parsing.

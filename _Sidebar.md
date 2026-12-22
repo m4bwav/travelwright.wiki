@@ -6,6 +6,8 @@ Using it
 - [Install Python](Install-Python)
 - [Troubleshooting](Troubleshooting)
 - [Commands](Commands)
+- [Overnight stops](Overnight-Stops)
+- [Travel rules](Travel-Rules)
 - [Privacy](Privacy)
 - [FAQ](FAQ)
 

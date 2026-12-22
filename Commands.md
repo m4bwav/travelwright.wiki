@@ -18,7 +18,7 @@ Since 0.4.0 it also reads layouts seen in real mail: airline legs stacked one va
 
 ## events
 
-Lists birthdays (from the people pages) and US holidays that fall inside the trip.
+Lists birthdays (from the people pages) and US holidays that fall inside the trip. `--people` is optional since 0.5.1; without it only holidays are listed. A birthday on 29 February shows on the 28th in a common year.
 
 ```sh
 python skills/travelwright/scripts/tw.py events out/trip.json --people skills/travelwright/evals/fixtures/people
@@ -47,3 +47,15 @@ python skills/travelwright/scripts/tw.py render out/trip.json --people skills/tr
 ```
 
 The checklist has sections for dates inside the trip, logistics from email, today, carry-on, clothes, each person and local facts. It flags amphetamine medicines to Japan as "do not carry" and names the UAE permit route (since 0.1.2).
+
+A trip by car gets road-trip lines and an "In the car" section instead of the flight lines (since 0.5.0).
+
+## stops
+
+Compares overnight stops on a long drive from a plan file.
+
+```sh
+python skills/travelwright/scripts/tw.py stops skills/travelwright/evals/fixtures/stops.json --md
+```
+
+`--md` prints a table; without it you get JSON. `-o FILE` writes to a file. The output and what the columns mean are on [Overnight stops](Overnight-Stops).

@@ -10,6 +10,10 @@ Yes, with less: save your confirmation emails as JSON (`{subject, from, date, bo
 
 It came from text matching and nobody has checked it against the email yet. The agent clears the mark only for fields it read in the source email.
 
+## Which rules does it know?
+
+US airport rules, car seats, medicines abroad and a few entry permits. They are on [Travel rules](Travel-Rules) with the date each was read. The agent looks a rule up again when it is older than its limit.
+
 ## Will it give me a forecast for next month?
 
 No. Beyond about a week out it says no forecast exists yet and points to weather.gov, and gives typical weather as typical.
